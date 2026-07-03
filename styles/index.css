@@ -1,0 +1,87 @@
+/* css */
+main {
+    width:393px; min-height:852px;
+    background-image:url(../images/bg.jpg);
+    background-size:100% auto;
+    margin:0 auto;
+    position:relative;
+}
+/* ========================1. title */
+main .title {
+    text-align:center;
+    padding-top:165px;
+    margin-bottom:190px;
+}
+main .title > * {
+    color:#fff;
+    letter-spacing:-0.02em;
+    margin-bottom:10px;
+}
+
+main .title p {
+    font-size:0.75em;
+}
+main .title h1 {
+    font-size:1.5em;
+    font-weight:600;
+}
+/* ===========================2. contents */
+main .contents {
+    display:flex;
+    flex-flow:column nowrap;
+    align-items:center;
+    gap:10px;
+}
+main .contents > * {
+    width:260px; height:40px;
+    border-radius:10px;
+    letter-spacing:-0.02em;
+}
+main .contents #user_constellation {
+    font-size:0.75em;
+    text-align:center;
+    color:#000;
+}
+main .contents #user_constellation::placeholder {
+    color:rgba(0,0,0,0.5);
+}
+main .contents #user_constellation:focus {
+    border:2px solid #FFE867;
+}
+main .contents #constellation_result_btn {
+    background-color:#FFE867;
+    font-size:0.875em;
+    font-weight:600;
+}
+/* =============================3. result_popup */
+main .result_popup {
+    width:346px; height:286px;
+    background-image:url(../images/result_bg.png);
+    background-size:100% auto;
+    background-position:center;
+    display:flex;
+    flex-flow:column nowrap;
+    justify-content:center;
+    align-items:center;
+    padding:0 36px;
+    gap:20px;
+    position:absolute;
+    top:33%; left:6%;
+}
+main .result_popup > * {
+    color:#fff;
+    letter-spacing:-0.02em;
+} 
+main .result_popup .title_s {
+    font-size:0.75em;
+}
+main .result_popup h2 {font-weight:600;}
+main .result_popup .fortune_content {
+    font-size:0.875em;
+    font-weight:600;
+    line-height:1.5;
+    text-align:center;
+}
+main .result_popup .date{
+    font-size:0.75em;
+}
